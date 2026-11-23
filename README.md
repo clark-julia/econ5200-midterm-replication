@@ -28,9 +28,11 @@ outputs, go to `output/executed/`.
 
 ## Data: source and licence
 
-- **Source:** hansen_dwi.dta` from the `scunning1975/mixtape` repository on GitHub
+- **Source:** hansen_dwi.dta` from the `scunning1975/mixtapehttps://raw.githubusercontent.com/scunning1975/mixtape/master/hansen_dwi.dta,) repository on GitHub
   (URL set in `download_data.py`). It contains 214,558 Washington State drunk-driving stops from 1999 to 2007. The underlying data were collected by Benjamin Hansen for the original paper.
-**Included or downloaded:** Downloaded on the first run (about 9.5 MB) and not committed to the repository, following the template default. The mixtape repository is under an MIT-style licence that permits copies if its notice is kept.
+**Included or downloaded:** Downloaded. download_data.py fetches the file on the first run which it stays small.
+  
+The template downloads by default: .gitignore excludes data/*.dta, and download_data.py fetches the files on the first run. Two facts to check before you decide:
 - The five files from `scunning1975/mixtape` (castle, card, lee, hansen, abortion) are in a repository under an MIT-style licence that permits copies if its notice is kept. The underlying data were collected by the original authors.
 - The Dehejia-Wahba files on `users.nber.org/~rdehejia` state no licence. Download them; do not commit them.
 
